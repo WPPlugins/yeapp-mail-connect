@@ -1,0 +1,346 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Yeapp Mail Connect 1.1.0\n"
+"Report-Msgid-Bugs-To: https://yeappdigital.com/\n"
+"Last-Translator: Yeapp Digital\n"
+"Language-Team: Yeapp Digital\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: tr_TR\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: yeapp-mail-connect\n"
+
+msgid "Yeapp Mail Connect"
+msgstr "Yeapp Mail Connect"
+
+msgid "Yeapp Mail"
+msgstr "Yeapp Mail"
+
+msgid "Settings"
+msgstr "Ayarlar"
+
+msgid "Help & Setup"
+msgstr "Yardım ve Kurulum"
+
+msgid "About"
+msgstr "Hakkında"
+
+msgid "Help"
+msgstr "Yardım"
+
+msgid "Gmail is not connected yet. Go to %s to connect your account."
+msgstr "Gmail henüz bağlı değil. Hesabınızı bağlamak için %s sayfasına gidin."
+
+msgid "Yeapp Mail Connect sends the emails your site generates (recipients, subject, message and attachments) to Google’s Gmail API so they can be delivered from your Gmail account, and uses Google OAuth to sign in. Your Google credentials and access tokens are stored in your site’s database. No data is sent to the plugin author. See Google’s Privacy Policy: https://policies.google.com/privacy"
+msgstr "Yeapp Mail Connect, sitenizin ürettiği e-postaları (alıcılar, konu, mesaj ve ekler) Gmail hesabınızdan teslim edilebilmesi için Google'ın Gmail API'sine gönderir ve oturum açmak için Google OAuth kullanır. Google kimlik bilgileriniz ve erişim belirteçleriniz sitenizin veritabanında saklanır. Eklenti geliştiricisine herhangi bir veri gönderilmez. Google Gizlilik Politikası: https://policies.google.com/privacy"
+
+msgid "Developed by %s"
+msgstr "Geliştirici: %s"
+
+msgid "Connection status"
+msgstr "Bağlantı durumu"
+
+msgid "Connected"
+msgstr "Bağlı"
+
+msgid "All emails sent by WordPress and your plugins now go out through this Gmail account."
+msgstr "WordPress ve eklentilerinizin gönderdiği tüm e-postalar artık bu Gmail hesabı üzerinden gönderiliyor."
+
+msgid "Disconnect"
+msgstr "Bağlantıyı kes"
+
+msgid "Not connected"
+msgstr "Bağlı değil"
+
+msgid "Emails are sent with the WordPress default."
+msgstr "E-postalar WordPress varsayılanıyla gönderiliyor."
+
+msgid "Connect with Gmail"
+msgstr "Gmail ile Bağlan"
+
+msgid "To connect, first save your Google app credentials below."
+msgstr "Bağlanmak için önce aşağıdaki Google uygulama bilgilerini kaydedin."
+
+msgid "How do I get them?"
+msgstr "Bunları nasıl alırım?"
+
+msgid "Google app credentials"
+msgstr "Google uygulama bilgileri"
+
+msgid "Client ID"
+msgstr "Client ID"
+
+msgid "Client Secret"
+msgstr "Client Secret"
+
+msgid "•••••••• (saved, type to change)"
+msgstr "•••••••• (kayıtlı, değiştirmek için yazın)"
+
+msgid "Sender name"
+msgstr "Gönderen adı"
+
+msgid "Leave empty to use your site title. The sender address is always the connected Gmail account."
+msgstr "Site başlığınızı kullanmak için boş bırakın. Gönderen adresi her zaman bağlı Gmail hesabıdır."
+
+msgid "Redirect URI"
+msgstr "Yönlendirme URI'si"
+
+msgid "Add this address exactly as shown to “Authorized redirect URIs” in Google Cloud."
+msgstr "Bu adresi, görüldüğü gibi Google Cloud'daki “Authorized redirect URIs” alanına ekleyin."
+
+msgid "Save changes"
+msgstr "Değişiklikleri kaydet"
+
+msgid "Send a test email"
+msgstr "Test e-postası gönder"
+
+msgid "Send test"
+msgstr "Testi gönder"
+
+msgid "Quick start"
+msgstr "Hızlı başlangıç"
+
+msgid "Yeapp Mail Connect sends your WordPress emails through your Gmail account using Google’s secure Gmail API. No SMTP server, password or port settings are needed. Setup takes about five minutes and is done only once."
+msgstr "Yeapp Mail Connect, WordPress e-postalarınızı Google'ın güvenli Gmail API'si ile Gmail hesabınız üzerinden gönderir. SMTP sunucusu, parola veya port ayarı gerekmez. Kurulum yaklaşık beş dakika sürer ve yalnızca bir kez yapılır."
+
+msgid "Create a Google Cloud project and enable the Gmail API (Step 1 below)."
+msgstr "Bir Google Cloud projesi oluşturun ve Gmail API'yi etkinleştirin (aşağıda 1. Adım)."
+
+msgid "Set up the OAuth consent screen and create an OAuth Client ID (Steps 2 and 3)."
+msgstr "OAuth onay ekranını yapılandırın ve bir OAuth Client ID oluşturun (2. ve 3. Adımlar)."
+
+msgid "Paste the Client ID and Client Secret on the Settings tab and save."
+msgstr "Client ID ve Client Secret değerlerini Ayarlar sekmesine yapıştırıp kaydedin."
+
+msgid "Click “Connect with Gmail”, choose your account and allow sending email."
+msgstr "“Gmail ile Bağlan”a tıklayın, hesabınızı seçin ve e-posta göndermeye izin verin."
+
+msgid "Send a test email to confirm everything works."
+msgstr "Her şeyin çalıştığını doğrulamak için bir test e-postası gönderin."
+
+msgid "Google Cloud setup (one time)"
+msgstr "Google Cloud kurulumu (tek seferlik)"
+
+msgid "Step 1: Create a project and enable the Gmail API"
+msgstr "1. Adım: Proje oluşturun ve Gmail API'yi etkinleştirin"
+
+msgid "Open the %s and create a new project (any name, for example “My Website Mail”)."
+msgstr "%s sayfasını açın ve yeni bir proje oluşturun (istediğiniz bir ad, örneğin “Web Sitem Mail”)."
+
+msgid "Google Cloud Console"
+msgstr "Google Cloud Console"
+
+msgid "With the project selected, open the %s page and click “Enable”."
+msgstr "Proje seçiliyken %s sayfasını açın ve “Etkinleştir”e tıklayın."
+
+msgid "Gmail API"
+msgstr "Gmail API"
+
+msgid "Step 2: Configure the OAuth consent screen"
+msgstr "2. Adım: OAuth onay ekranını yapılandırın"
+
+msgid "Go to “APIs & Services → OAuth consent screen” (in newer consoles: “Google Auth Platform”)."
+msgstr "“APIs & Services → OAuth consent screen” bölümüne gidin (yeni konsolda: “Google Auth Platform”)."
+
+msgid "Choose “External” as the user type and fill in the app name and your email address."
+msgstr "Kullanıcı türü olarak “External” (Harici) seçin ve uygulama adı ile e-posta adresinizi doldurun."
+
+msgid "Under “Data access / Scopes”, add the scope “…/auth/gmail.send”."
+msgstr "“Data access / Scopes” bölümünde “…/auth/gmail.send” kapsamını ekleyin."
+
+msgid "Set the publishing status to <strong>In production</strong>. If it stays in “Testing”, Google expires the connection after 7 days and emails stop being sent."
+msgstr "Yayın durumunu <strong>In production</strong> (Yayında) yapın. “Testing” modunda kalırsa Google bağlantıyı 7 gün sonra sonlandırır ve e-postalar gönderilmez."
+
+msgid "Step 3: Create the OAuth Client ID"
+msgstr "3. Adım: OAuth Client ID oluşturun"
+
+msgid "Go to “Credentials → Create credentials → OAuth client ID”."
+msgstr "“Credentials → Create credentials → OAuth client ID” yolunu izleyin."
+
+msgid "Application type: “Web application”."
+msgstr "Uygulama türü: “Web application”."
+
+msgid "Under “Authorized redirect URIs” add exactly this address:"
+msgstr "“Authorized redirect URIs” alanına tam olarak şu adresi ekleyin:"
+
+msgid "Click “Create”, then copy the Client ID and Client Secret into the Settings tab."
+msgstr "“Create”e tıklayın, ardından Client ID ve Client Secret değerlerini Ayarlar sekmesine kopyalayın."
+
+msgid "Step 4: Connect"
+msgstr "4. Adım: Bağlanın"
+
+msgid "On the Settings tab click “Connect with Gmail”. Google may warn that the app is unverified because it is your own app: click “Advanced”, then “Go to … (unsafe)”. On the permission screen make sure the “Send email on your behalf” box is ticked, then allow."
+msgstr "Ayarlar sekmesinde “Gmail ile Bağlan”a tıklayın. Uygulama size ait olduğu için Google “doğrulanmamış uygulama” uyarısı verebilir: “Gelişmiş”e, ardından “… sitesine git (güvenli değil)” seçeneğine tıklayın. İzin ekranında “E-posta gönder” kutusunun işaretli olduğundan emin olun ve izin verin."
+
+msgid "Troubleshooting"
+msgstr "Sorun giderme"
+
+msgid "Error: “Request had insufficient authentication scopes”"
+msgstr "Hata: “Request had insufficient authentication scopes”"
+
+msgid "The sending permission was not granted. Click “Disconnect”, remove this app’s access at myaccount.google.com/permissions, connect again and tick the “Send email on your behalf” box."
+msgstr "Gönderme izni verilmemiş. “Bağlantıyı kes”e tıklayın, myaccount.google.com/permissions adresinden bu uygulamanın erişimini kaldırın, tekrar bağlanın ve “E-posta gönder” kutusunu işaretleyin."
+
+msgid "Error: “redirect_uri_mismatch”"
+msgstr "Hata: “redirect_uri_mismatch”"
+
+msgid "The redirect URI in Google Cloud does not match this site. Copy the address from the Settings tab exactly, including https:// and without extra spaces, and save it in your OAuth client."
+msgstr "Google Cloud'daki yönlendirme URI'si bu siteyle eşleşmiyor. Ayarlar sekmesindeki adresi https:// dahil, fazladan boşluk olmadan aynen kopyalayıp OAuth istemcinize kaydedin."
+
+msgid "Google did not return a refresh token"
+msgstr "Google yenileme belirteci (refresh token) döndürmedi"
+
+msgid "Google only returns it the first time. Remove this app’s access at myaccount.google.com/permissions and connect again."
+msgstr "Google bunu yalnızca ilk bağlanmada verir. myaccount.google.com/permissions adresinden bu uygulamanın erişimini kaldırıp tekrar bağlanın."
+
+msgid "It worked for a week and then stopped"
+msgstr "Bir hafta çalıştı, sonra durdu"
+
+msgid "Your Google OAuth consent screen is probably still in “Testing” mode. Change it to “In production” and reconnect."
+msgstr "Google OAuth onay ekranınız büyük olasılıkla hâlâ “Testing” modunda. Bunu “In production” yapıp yeniden bağlanın."
+
+msgid "The Gmail API is not enabled"
+msgstr "Gmail API etkin değil"
+
+msgid "Enable the Gmail API in the same Google Cloud project that owns your Client ID, then wait a few minutes and try again."
+msgstr "Gmail API'yi Client ID'nizin ait olduğu Google Cloud projesinde etkinleştirin, birkaç dakika bekleyip tekrar deneyin."
+
+msgid "Emails show raw HTML code"
+msgstr "E-postalarda ham HTML kodu görünüyor"
+
+msgid "The plugin detects HTML automatically. To force it for a specific case, use the filter <code>yeappmc_is_html</code> (return true or false)."
+msgstr "Eklenti HTML içeriği otomatik algılar. Belirli bir durumda zorlamak için <code>yeappmc_is_html</code> filtresini kullanın (true veya false döndürün)."
+
+msgid "The sender is not the address I expected"
+msgstr "Gönderen adresi beklediğim adres değil"
+
+msgid "Gmail always sends from the connected account. To use another address, add it in Gmail under Settings → Accounts → “Send mail as”. Reply-To headers from your plugins are kept."
+msgstr "Gmail her zaman bağlı hesaptan gönderir. Başka bir adres kullanmak için Gmail'de Ayarlar → Hesaplar → “Şu adresten e-posta gönder” bölümüne ekleyin. Eklentilerinizin Reply-To (yanıt adresi) başlıkları korunur."
+
+msgid "Sending limits"
+msgstr "Gönderim limitleri"
+
+msgid "Free Gmail accounts can send about 500 emails per day and Google Workspace accounts about 2,000. For high volume mail, a dedicated transactional email service is a better fit."
+msgstr "Ücretsiz Gmail hesapları günde yaklaşık 500, Google Workspace hesapları yaklaşık 2.000 e-posta gönderebilir. Yüksek hacimli gönderimler için özel bir işlemsel e-posta servisi daha uygundur."
+
+msgid "Need more help?"
+msgstr "Daha fazla yardım mı gerekiyor?"
+
+msgid "Visit %s and get in touch with us. Please include your WordPress and PHP versions and the exact error message."
+msgstr "%s adresini ziyaret edip bizimle iletişime geçin. Lütfen WordPress ve PHP sürümlerinizi ve hata mesajının tamamını ekleyin."
+
+msgid "About this plugin"
+msgstr "Bu eklenti hakkında"
+
+msgid "Yeapp Mail Connect is a lightweight alternative to full SMTP plugins. It sends the emails of your site through your Gmail account using the official Gmail API over HTTPS, so it keeps working even when your hosting blocks SMTP ports."
+msgstr "Yeapp Mail Connect, kapsamlı SMTP eklentilerine hafif bir alternatiftir. Sitenizin e-postalarını HTTPS üzerinden resmi Gmail API ile Gmail hesabınız üzerinden gönderir; bu yüzden hosting firmanız SMTP portlarını kapatsa bile çalışmaya devam eder."
+
+msgid "Version"
+msgstr "Sürüm"
+
+msgid "Developer"
+msgstr "Geliştirici"
+
+msgid "Website"
+msgstr "Web sitesi"
+
+msgid "License"
+msgstr "Lisans"
+
+msgid "Requirements"
+msgstr "Gereksinimler"
+
+msgid "Features"
+msgstr "Özellikler"
+
+msgid "Connect your Gmail account with Google sign-in, no SMTP password stored."
+msgstr "Gmail hesabınızı Google ile oturum açarak bağlayın, SMTP parolası saklanmaz."
+
+msgid "Works with every plugin that uses wp_mail(): forms, WooCommerce, LMS and more."
+msgstr "wp_mail() kullanan tüm eklentilerle çalışır: form, WooCommerce, LMS ve daha fazlası."
+
+msgid "HTML emails, Cc, Bcc, Reply-To and attachments are supported."
+msgstr "HTML e-postalar, Cc, Bcc, Reply-To ve ekler desteklenir."
+
+msgid "Built-in test email and clear, actionable error messages."
+msgstr "Dahili test e-postası ve anlaşılır, çözüm öneren hata mesajları."
+
+msgid "Falls back to the WordPress default when disconnected."
+msgstr "Bağlantı kesildiğinde WordPress varsayılanına geri döner."
+
+msgid "English and Turkish, shown automatically according to your site language."
+msgstr "İngilizce ve Türkçe; site dilinize göre otomatik gösterilir."
+
+msgid "Privacy"
+msgstr "Gizlilik"
+
+msgid "Your Google credentials and access tokens are stored only in your own WordPress database. The plugin talks directly to Google and does not send any data to Yeapp Digital or any third party. The only permission requested is sending email and reading the email address of the connected account."
+msgstr "Google kimlik bilgileriniz ve erişim belirteçleriniz yalnızca kendi WordPress veritabanınızda saklanır. Eklenti doğrudan Google ile iletişim kurar; Yeapp Digital'e veya herhangi bir üçüncü tarafa veri göndermez. İstenen tek izinler e-posta göndermek ve bağlı hesabın e-posta adresini okumaktır."
+
+msgid "You do not have permission to do this."
+msgstr "Bu işlemi yapmaya yetkiniz yok."
+
+msgid "Settings saved."
+msgstr "Ayarlar kaydedildi."
+
+msgid "Please save your Client ID and Client Secret first."
+msgstr "Lütfen önce Client ID ve Client Secret bilgilerinizi kaydedin."
+
+msgid "Verification failed (state mismatch). Please try again."
+msgstr "Doğrulama başarısız oldu (state uyuşmuyor). Lütfen tekrar deneyin."
+
+msgid "Google denied the connection: %s"
+msgstr "Google bağlantıyı reddetti: %s"
+
+msgid "Google did not return an authorization code."
+msgstr "Google bir yetkilendirme kodu döndürmedi."
+
+msgid "Permission to send email was not granted. On the Google screen, tick “Send email on your behalf” and connect again."
+msgstr "E-posta gönderme izni verilmedi. Google ekranında “E-posta gönder” kutusunu işaretleyip tekrar bağlanın."
+
+msgid "Google did not return a refresh token. Remove the app’s access in your Google Account permissions and connect again."
+msgstr "Google bir yenileme belirteci (refresh token) döndürmedi. Google Hesabı izinlerinizden uygulamanın erişimini kaldırıp tekrar bağlanın."
+
+msgid "Gmail account connected: %s"
+msgstr "Gmail hesabı bağlandı: %s"
+
+msgid "Disconnected. Emails will be sent with the WordPress default again."
+msgstr "Bağlantı kesildi. E-postalar yeniden WordPress varsayılanıyla gönderilecek."
+
+msgid "Please enter a valid email address."
+msgstr "Lütfen geçerli bir e-posta adresi girin."
+
+msgid "Yeapp Mail Connect test email"
+msgstr "Yeapp Mail Connect test e-postası"
+
+msgid "This email was sent from %s using the Gmail API. Everything works!"
+msgstr "Bu e-posta %s sitesinden Gmail API kullanılarak gönderildi. Her şey çalışıyor!"
+
+msgid "Could not send: %s"
+msgstr "Gönderilemedi: %s"
+
+msgid "Test email sent to %s."
+msgstr "Test e-postası %s adresine gönderildi."
+
+msgid "Unknown token error"
+msgstr "Bilinmeyen belirteç hatası"
+
+msgid "Gmail is not connected."
+msgstr "Gmail bağlı değil."
+
+msgid "Gmail authorization is no longer valid. Please reconnect from the plugin settings."
+msgstr "Gmail yetkisi artık geçerli değil. Lütfen eklenti ayarlarından yeniden bağlanın."
+
+msgid "Gmail API error (%s)"
+msgstr "Gmail API hatası (%s)"
+
+msgid "Gmail sending permission is missing. Disconnect, remove the app’s access at myaccount.google.com/permissions, then connect again and tick “Send email on your behalf”."
+msgstr "Gmail gönderme izni eksik. Bağlantıyı kesin, myaccount.google.com/permissions adresinden uygulamanın erişimini kaldırın, ardından tekrar bağlanın ve “E-posta gönder” kutusunu işaretleyin."
+
+msgid "The Gmail API is not enabled in your Google Cloud project. Enable it and wait a few minutes. (%s)"
+msgstr "Gmail API, Google Cloud projenizde etkin değil. Etkinleştirip birkaç dakika bekleyin. (%s)"
+
+msgid "Send all WordPress emails through your Gmail account. Connect with Google in one click, no SMTP setup needed."
+msgstr "Tüm WordPress e-postalarını Gmail hesabınız üzerinden gönderin. Google ile tek tıkla bağlanın, SMTP ayarı gerekmez."
+
